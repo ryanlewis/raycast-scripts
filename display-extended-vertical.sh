@@ -29,8 +29,8 @@ fi
 echo "🖥️ Extended + vertical..."
 
 displayplacer \
-    "id:${MACBOOK_ID} res:1728x1117 hz:120 color_depth:8 scaling:on origin:(0,0) degree:0" \
-    "id:${EXTERNAL_32_INCH} res:3360x1890 hz:60 color_depth:8 scaling:on origin:(1728,0) degree:0" \
-    "id:${EXTERNAL_27_INCH} res:2560x1440 hz:100 color_depth:8 scaling:off origin:(5088,-424) degree:270"
+    "id:${EXTERNAL_32_INCH} res:3360x1890 hz:60 color_depth:8 scaling:on origin:(0,0) degree:0" \
+    "id:${MACBOOK_ID} res:1728x1117 hz:120 color_depth:8 scaling:on origin:(-1728,0) degree:0" \
+    "id:${EXTERNAL_27_INCH} res:1440x2560 hz:100 color_depth:8 scaling:off origin:(3360,-424) degree:270"
 
 [ $? -eq 0 ] && echo "✅ Extended (vertical)" || echo "❌ Failed"
