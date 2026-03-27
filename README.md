@@ -4,6 +4,13 @@ A collection of useful Raycast scripts for macOS automation.
 
 ## Scripts Overview
 
+### Developer Utils
+
+- **Markdown to Rich Text** (`mdclip`) - Convert markdown on the clipboard to rich text (HTML) for pasting into Slack, Confluence, etc. Automatically converts markdown tables to indented lists for better Slack compatibility.
+- **Mermaid to Clipboard** - Render a Mermaid diagram from the clipboard to a PNG image and copy it back. Available in two variants:
+  - `mermaid-clip.raycast.sh` — with dropdown arguments for scale (1x/2x/4x) and theme (default/dark/forest/neutral)
+  - `mermaid-clip.sh` — simple version with no arguments (2x, transparent background)
+
 ### System Scripts
 
 - **Toggle Mouse Scroll Direction** - Switch between natural and traditional mouse scrolling
@@ -16,6 +23,22 @@ A collection of useful Raycast scripts for macOS automation.
 - **Display Mirror** - Mirror all displays to MacBook screen
 
 ## Prerequisites
+
+### Markdown to Rich Text
+
+Requires **cmark** (the CommonMark CLI):
+
+```bash
+pip install commonmark
+```
+
+### Mermaid to Clipboard
+
+Requires **mermaid-cli**:
+
+```bash
+brew install mermaid-cli
+```
 
 ### Display Management Scripts
 
